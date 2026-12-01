@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.env
+*.db
+*.sqlite3
+node_modules/
+frontend/build/
+frontend/dist/
+.DS_Store
+.coverage
+htmlcov/
+uploads/
+*.log
+
+# Local SQLite sidecar files
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Compiled C++ objects
+*.o
+*.obj
+
+# OS-generated files
+Thumbs.db
+Desktop.ini

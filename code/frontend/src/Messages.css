@@ -1,0 +1,43 @@
+.sl-messages {
+  display: grid;
+  grid-template-columns: minmax(13rem, 1fr) minmax(0, 2fr);
+  gap: 1rem;
+}
+.sl-messages section {
+  padding: 1rem;
+  border: 1px solid #dce3eb;
+  border-radius: .75rem;
+  background: #fff;
+  color: #172338;
+  min-width: 0;
+}
+.sl-messages h2 { font-size: 1.1rem; margin: .75rem 0; }
+.sl-messages form { display: grid; gap: .5rem; }
+.sl-messages label { font-weight: 600; }
+.sl-messages input, .sl-messages textarea, .sl-messages button {
+  font: inherit;
+  padding: .5rem .75rem;
+  border: 1px solid #aab9ca;
+  border-radius: .4rem;
+  min-width: 0;
+}
+.sl-messages button { background: #edf3fb; color: #172338; cursor: pointer; }
+.sl-messages button[aria-pressed="true"] { background: #d9e8fb; border-color: #416aa1; }
+.sl-messages button:disabled { opacity: .6; cursor: default; }
+.sl-messages ul, .sl-message-history { list-style: none; padding: 0; }
+.sl-messages ul li { margin: .35rem 0; }
+.sl-messages ul button { width: 100%; text-align: left; overflow-wrap: anywhere; }
+.sl-messages small, .sl-messages time { display: block; font-size: .8rem; color: #43536a; }
+.sl-message-history { display: flex; flex-direction: column; gap: .5rem; }
+.sl-message-history li {
+  align-self: flex-start;
+  max-width: 85%;
+  background: #edf1f6;
+  border-radius: .6rem;
+  padding: .5rem .75rem;
+}
+.sl-message-history li.sent { align-self: flex-end; background: #dcecff; }
+.sl-message-history p { margin: 0 0 .25rem; overflow-wrap: anywhere; white-space: pre-wrap; }
+@media (max-width: 720px) {
+  .sl-messages { grid-template-columns: 1fr; }
+}
